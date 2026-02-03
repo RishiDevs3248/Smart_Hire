@@ -252,7 +252,6 @@ const TestPage = () => {
                             </div>
                         </div>
                         {Object.keys(questions).map((section) => (
-                            // Whole body Ç
                             <Accordion key={section} style={{
                                 border: "1px solid black",
                                 borderRadius: "12px",
@@ -319,48 +318,12 @@ const TestPage = () => {
                         >
                             Submit
                         </Button>
-                        {/* <Button
-                            variant="outlined"
-                            color="secondary"
-                            sx={{
-                                mt: 3,
-                                borderRadius: "12px"
-                            }}
-                            onClick={handleRedirectToResources}
-                            style={{ marginTop: '20px', marginLeft: '10px' }}
-                        >
-                            View Resources
-                        </Button> */}
-                        {/* {result && (
-                            <div style={{ marginTop: '20px' }}>
-                                <Typography variant="h5" gutterBottom>
-                                    Your Results:
-                                </Typography>
-                                {Object.keys(result).map((section) => (
-                                    <Typography key={section} variant="h6" style={{ marginBottom: '10px' }}>
-                                        {`${section}: ${result[section]} / ${questions[section].length}`}
-                                    </Typography>
-                                ))}
-                                <Button
-                                    variant="outlined"
-                                    color="secondary"
-                                    sx={{
-                                        mt: 3,
-                                        borderRadius: "12px",
-                                    }}
-                                    onClick={handleRedirectToResources}
-                                    style={{ marginTop: '20px' }}
-                                >
-                                    View Resources
-                                </Button>
-                            </div>
-
-                        )} */}
                     </div>
                 </div>
             </div>
         </div>
     );
 };
+
 
 export default TestPage;
